@@ -18,7 +18,7 @@
     },
     "--fileformat": {
         "alias": "-f",
-        "value": "jpg",
+        "value": "tif",
         "default": "jpg",
         "help": "Specify page segmentation mode.",
         "description": "Fileformat of the images"
