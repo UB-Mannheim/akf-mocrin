@@ -8,12 +8,14 @@ ENV DEBIAN_FRONTEND noninteractive
 ENV DEBCONF_NONINTERACTIVE_SEEN true
 
 RUN apt-get update && apt-get install --no-install-recommends -y \
-  python python3 python3-dev python3-pip python3-setuptools python3-tk\
+  apt-utils python python-pip python-tk \
+  python3 python3-dev python3-pip python3-setuptools python3-tk\
   gcc git openssh-client libutf8proc-dev build-essential \
   libtesseract-dev libleptonica-dev autoconf automake libtool \
   autoconf-archive pkg-config libpng-dev libjpeg8-dev libtiff5-dev  zlib1g-dev &&\
   pip3 install --upgrade wheel && \
   pip3 install -r ./tmp/requirements.txt &&\
+  pip install -r ./tmp/requirements.txt &&\
   mkdir -p /home/developer/coding/mocrin/ && \
   cd /home/developer/coding/ && \
   git clone https://github.com/tesseract-ocr/tesseract && \

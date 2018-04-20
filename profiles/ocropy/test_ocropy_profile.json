@@ -619,7 +619,7 @@
             },
             "--model": {
                 "default": "en-default.pyrnn.gz",
-                "value": "akf-model.pyrnn.gz",
+                "value": "en-default.pyrnn.gz",
                 "help": "line recognition model",
                 "alias": "-m"
             },
