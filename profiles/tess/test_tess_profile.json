@@ -15,7 +15,7 @@
             "padprc": 0.0,
             "choices":{
                 "level": "char, word, line",
-                "filter": "Takes the expr seperated by '|' grp of expr '||'. E.g. a|home|wer||b|garden, it also takes special '*'-arguments = [*ascii_letters,*ascii_lowercase,*ascii_uppercase,*digits,*punctuation] whiche trigger the options of the string-module (Python),",
+                "filter": "Takes the expr separated by '|' grp of expr '||'. E.g. a|home|wer||b|garden, it also takes special '*'-arguments = [*ascii_letters,*ascii_lowercase,*ascii_uppercase,*digits,*punctuation] whiche trigger the options of the string-module (Python),",
                 "filterop":"and, or",
                 "filtergrp":"and, or",
                 "regex":"This takes expressions for the search-function from the re-module (Python) (deactivatees the filter options). E.g. [z] finds all words with 'z'",

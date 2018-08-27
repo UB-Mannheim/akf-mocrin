@@ -37,6 +37,6 @@ def get_filenames(fileformat,PATHINPUT:str):
     elif os.path.isfile(PATHINPUT):
         files = [PATHINPUT]
     else:
-        print("Input informations are not correct.")
+        print("Input information is not correct.")
     return files
 

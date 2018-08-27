@@ -127,7 +127,7 @@ def cutter(file:str, fileout:str, tess_profile:dict):
     Cuts areas (char, word, line) which contains user-specific expression
     :param file: inputfile
     :param fileout: output filename
-    :param tess_profile: profile containing user-specific informations and options
+    :param tess_profile: profile containing user-specific information and options
     :return:
     """
     try:
