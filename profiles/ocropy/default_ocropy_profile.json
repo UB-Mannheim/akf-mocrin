@@ -337,7 +337,7 @@
                 "action": "store_true",
                 "default": "0",
                 "value": "0",
-                "help": "dont use missing or empty output files in the calculation",
+                "help": "don't use missing or empty output files in the calculation",
                 "alias": "-s"
             },
             "--parallel": {
@@ -370,7 +370,7 @@
                 "action": "store_true",
                 "default": "0",
                 "value": "0",
-                "help": "dont use missing or empty output files in the calculation",
+                "help": "don't use missing or empty output files in the calculation",
                 "alias": "-s"
             },
             "--confusion": {
@@ -437,7 +437,7 @@
                 "action": "store_true",
                 "default": "0",
                 "value": "0",
-                "help": "dont perform line estimation and load .dew.png file",
+                "help": "don't perform line estimation and load .dew.png file",
                 "alias": "-E"
             },
             "--height": {
@@ -534,7 +534,7 @@
                 "default": "-1",
                 "value": "-1",
                 "type": "int",
-                "help": "manually set the number of already learned lines which influences the naming and stoping condition, default: %(defaults) which will then be overriden by the value saved in the network"
+                "help": "manually set the number of already learned lines which influences the naming and stopping condition, default: %(defaults) which will then be overridden by the value saved in the network"
             },
             "--exec": {
                 "default": "None",
@@ -627,7 +627,7 @@
                 "action": "store_true",
                 "default": "0",
                 "value": "0",
-                "help": "dont normalize the textual output from the recognizer",
+                "help": "don't normalize the textual output from the recognizer",
                 "alias": "-N"
             },
             "--llocs": {
@@ -1029,14 +1029,14 @@
                 "action": "store_true",
                 "default": "0",
                 "value": "0",
-                "help": "dont output line breaks",
+                "help": "don't output line breaks",
                 "alias": "-b"
             },
             "--nopars": {
                 "action": "store_true",
                 "default": "0",
                 "value": "0",
-                "help": "dont output paragraphs",
+                "help": "don't output paragraphs",
                 "alias": "-p"
             },
             "--fscale": {

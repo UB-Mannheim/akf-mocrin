@@ -178,7 +178,7 @@ def start_tess(file:str,path_out:str, tess_profile:dict,args)->int:
         store_settings(path_out,tess_profile,args, "Tesseract")
     path_out+= args.infotxt
     # with tesserocr obsolete ||
-    # use if tesserocr should not be installed -> than cut and extended hocr cant be used
+    # use if tesserocr should not be installed -> than cut and extended hocr can't be used
     # all dependencies have to be removed (tessapi..)
     # maybe OCR-D can build another useful api, if so please replace
         #parameters = ""

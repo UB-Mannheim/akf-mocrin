@@ -19,7 +19,7 @@ The purpose of this database is to serve as an exchange and store platform using
 pandas as handler. Combining pandas and the dataframe-objectifier offers a 
 wide-range of performant use-cases like msa. 
 To evaluate the results you can either use the common standard
-isri tool to generate a accuracy report or do visual comparision with diff-tools (default "meld").
+isri tool to generate an accuracy report or do visual comparison with diff-tools (default "meld").
 
 Note that the automatic processing will sometimes need some manual adjustments.
 
@@ -122,15 +122,15 @@ Parse files to db and do preprocessing:
     
     $ python3 ./plt_charinfo.py
     
-Combine files and generate a accuracy report:
+Combine files and generate an accuracy report:
 
     # All parameters can set in the voter config
     # set DO_MSA_BEST to perform msa (not Textdistance) method
-    # set DO_ISRI_VAL to generate a accuracy report
+    # set DO_ISRI_VAL to generate an accuracy report
     
     $ python3 ./main_msa_ndist_charconf.py
     
-To perform a visual comparision:
+To perform a visual comparison:
 
     $ python3 ./result_visualization.py
 
